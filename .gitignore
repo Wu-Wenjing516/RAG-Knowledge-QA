@@ -1,0 +1,90 @@
+# ========================== Python 相关 ==========================
+# Python 编译生成的字节码文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python 缓存/日志文件
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+venv/
+ENV/
+.venv/
+env/
+env3/
+
+# ========================== 项目生成的临时文件 ==========================
+# 项目运行生成的 CSV 文件（知识库、评估报告）
+*.csv
+knowledge_base.csv
+evaluation_report.csv
+
+# FAISS 向量库文件
+*.faiss
+*.index
+
+# 日志文件
+*.log
+logs/
+
+# ========================== 系统/编辑器相关 ==========================
+# Windows 系统文件
+Thumbs.db
+Desktop.ini
+
+# Mac 系统文件
+.DS_Store
+
+# VS Code 配置文件（可选忽略，保留则上传后同步配置）
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# 其他编辑器配置
+.idea/
+*.swp
+*.swo
+
+# ========================== 敏感/环境文件 ==========================
+# 环境变量配置文件
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 密钥/证书文件
+*.pem
+*.key
+*.crt
+*.p12
+
+# ========================== 其他临时文件 ==========================
+# 压缩包
+*.zip
+*.rar
+*.7z
+
+# 缓存文件
+.cache/

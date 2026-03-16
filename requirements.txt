@@ -1,0 +1,7 @@
+sentence-transformers>=2.2.2
+numpy>=1.24.0
+pandas>=2.0.0
+faiss-cpu>=1.7.4  # 注意：faiss-gpu需要CUDA，CPU版更通用
+gradio>=4.0.0
+transformers>=4.30.0
+torch>=2.0.0
