@@ -1,0 +1,23 @@
+# 项目基础配置
+project_name: "LLM_Agent_Tool_Assistant"
+log_level: "INFO"
+
+# LLM 配置（通义千问）
+llm:
+  type: "dashscope"
+  dashscope:
+    api_key: "sk-7f177f1ba5ec40fcb7023d21e1b09d01"  # 阿里云灵积平台获取
+    model: "qwen-turbo"
+
+# MySQL 数据库配置
+mysql:
+  host: "localhost"
+  port: 3306
+  user: "root"
+  password: "Mysql12024!"  # 本地MySQL密码
+  database: "test_db"  # 确保该数据库存在且包含test_table表
+
+# RAG 配置（扩展用）
+rag:
+  vector_db_path: "./chroma_db"
+  knowledge_base_path: "./knowledge_base"
